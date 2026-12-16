@@ -38,3 +38,9 @@ export function auditStripeKeySafety(apiKey: string) {
 
 ## Technical Deep Dive
 - Full TypeScript Visa CE 3.0 walkthrough on DEV.to: https://dev.to/passgeo/implementing-visa-compelling-evidence-30-ce-30-with-the-stripe-disputes-api-using-ael
+
+## Live Interactive Sandbox & Resources
+- Live Zero-Refund-Access Workbench: https://disputeproof-coral.vercel.app/workbench
+- Shopify App Zero-Refund Security Architecture: https://disputeproof-coral.vercel.app/shopify-app
+- 2026 Chargeflow & Disputifier Comparison: https://disputeproof-coral.vercel.app/chargeflow-disputifier-alternative
+- Machine-Readable Docs (`llms.txt`): https://disputeproof-coral.vercel.app/llms.txt
